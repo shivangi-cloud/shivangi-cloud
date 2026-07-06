@@ -1,15 +1,17 @@
 # Hey, I'm Shivangi 👋
 
-I'm a vibe coder. I turn marketing problems into working software — systems, formats, AI agents, and web apps — usually shipped as a **single HTML file** you can run today. No installs, no API keys, no backend.
+I'm a vibe coder. I turn marketing problems into working software systems, formats, AI agents, and web apps, usually shipped as a **single HTML file** you can run today. No installs, no API keys, no backend.
 
-🚢 **Shipping cadence:** a small app every day, a big one every week, a very big one every month.
+🚀 Building in public. Every project becomes a reusable system, case study, or open-source experiment.
 
 ## What I build
 
-- 🏭 **Content systems** — AI content factories, voice-locked ghostwriting pipelines, posting calendars that push to Notion
-- 🤖 **Agents & formats** — repeatable systems that make marketing teams faster
-- 🕹️ **Playable marketing** — branded browser games and interactive experiences
-- 🎨 **Brand tooling** — brand boards, drop pages, strategy decks as living web pages
+- 🤖 **AI Systems** — AI agents, automations, prompt frameworks, and workflows that eliminate repetitive work.
+- 🧠 **Operating Systems** — career OS, content OS, business dashboards, project management systems, and second-brain tools.
+- 📈 **Growth & Content Engines** — AI-powered content pipelines, marketing systems, SEO workflows, social media operating systems, and reusable content frameworks.
+- 🎨 **AI Creative Studio** — AI-generated videos, images, UGC ads, interactive campaigns, brand assets, and storytelling experiments.
+- 🚀 **Products & Prototypes** — full-stack web apps, internal tools, dashboards, MVPs, and experiments built rapidly with AI.
+- 📚 **Knowledge Systems** — documentation, case studies, prompt libraries, learning systems, and reusable frameworks that compound over time.
 
 ## Featured builds
 
@@ -27,4 +29,4 @@ I'm a vibe coder. I turn marketing problems into working software — systems, f
 
 If you're a marketer with a workflow that feels like it should be an app: it probably can be, in a day.
 
-📫 **shivangi@dabba.com**
+📫 **shivangi.upadhyay2022@gmail.com**
